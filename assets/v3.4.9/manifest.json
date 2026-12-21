@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "version": "3.4.9",
+  "registry": "AICHI_ASSETS_V349",
+  "total_entries": 311,
+  "files": {
+    "agriculture.js": {
+      "bytes": 983598,
+      "sha256": "fb6988acc4af4a4f79398dd47ad663c3e8e0680c715e89708cb11bc4cb9cf80b",
+      "entries": 63
+    },
+    "atlas.js": {
+      "bytes": 4134597,
+      "sha256": "fd9e1f14a0e1dbc1102a5d221ec6a310b3dc42ce28becd5246639fc54f698f73",
+      "entries": 1
+    },
+    "characters.js": {
+      "bytes": 81290,
+      "sha256": "67cd3751ff6607d0e385e470e473b67bad5c4c39184c43cba7a443358fcb34a6",
+      "entries": 24
+    },
+    "heritage.js": {
+      "bytes": 6250354,
+      "sha256": "b7dca9c56fa5f40608fc81e1fda6692f81aa8da44945c13aa1d764d7bb524e64",
+      "entries": 70
+    },
+    "industry.js": {
+      "bytes": 1612446,
+      "sha256": "f08d692b998dbbd2cfe13e928253ed0998040e495d4267d87572af75034ba44e",
+      "entries": 66
+    },
+    "map-data.js": {
+      "bytes": 38478,
+      "sha256": "439366021619f1907075db91a301eda2012276857dba6877baab7a12cbf855c4",
+      "entries": 5
+    },
+    "public.js": {
+      "bytes": 1151894,
+      "sha256": "adea0e18d2663022f546657bc6eccccab881894188313f2148b544940104efd3",
+      "entries": 32
+    },
+    "terrain.js": {
+      "bytes": 769638,
+      "sha256": "e7b8f5bac3e4b935d4c0c378457eae743c11adb7211e137699a3abe2567ea7b6",
+      "entries": 36
+    },
+    "transport.js": {
+      "bytes": 185214,
+      "sha256": "c2ce571da84391badac7134b5e351a2f62607275d83bb098bad83879dbe157cd",
+      "entries": 14
+    }
+  }
+}
