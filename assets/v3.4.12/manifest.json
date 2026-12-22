@@ -1,0 +1,213 @@
+{
+  "schema": 1,
+  "version": "3.4.12",
+  "registry": "AICHI_ASSETS_V3412",
+  "total_entries": 331,
+  "files": {
+    "agriculture-1.js": {
+      "bytes": 807400,
+      "sha256": "2c6a5bc4967770bd66c75b1b1ee35d06130ec9ec81025c3c4b7026a66cb601b9",
+      "entries": 53
+    },
+    "agriculture-2.js": {
+      "bytes": 176304,
+      "sha256": "cf47bd5a5522e8b79198d1173f6e247ffd116e7928de438fbe0652228ca69864",
+      "entries": 10
+    },
+    "atlas.js": {
+      "bytes": 4134599,
+      "sha256": "1bcb880ad1d8aa77a2af334262e85e57a6cb57dc87ce7c1deb568b19f62ea22f",
+      "entries": 1
+    },
+    "characters.js": {
+      "bytes": 81292,
+      "sha256": "e393e814a7ad16425293229579e98cb754a556b24ae818cc21b2d410de3e23ff",
+      "entries": 24
+    },
+    "heritage-1.js": {
+      "bytes": 803348,
+      "sha256": "b36ac004ebd80eb4d9a2863888f1ee8c3ebb2046935d4e2d572b8c0e82ca3772",
+      "entries": 8
+    },
+    "heritage-2.js": {
+      "bytes": 800716,
+      "sha256": "02f127bfdb72c06c135422149d0b9424fd24fd18159b5d181db812cd85465913",
+      "entries": 7
+    },
+    "heritage-3.js": {
+      "bytes": 764728,
+      "sha256": "40579aca6a8ead314544fbfab726dd2fd9e9d2247cd81082211b14d90f7fd456",
+      "entries": 6
+    },
+    "heritage-4.js": {
+      "bytes": 762016,
+      "sha256": "3ecc2decb322041123a1480d27074ca48d088aca01409a411b0b12168f38a1e2",
+      "entries": 7
+    },
+    "heritage-5.js": {
+      "bytes": 785956,
+      "sha256": "d13741190c8b67316ab0827a3d0a4dd1a49a901aa72d4489b49755fb5e252a1b",
+      "entries": 7
+    },
+    "heritage-6.js": {
+      "bytes": 715368,
+      "sha256": "1e11f45a303a1aa63c06366b065cf2b644e3bc9e53883e9e6323e00b0427bdf9",
+      "entries": 7
+    },
+    "heritage-7.js": {
+      "bytes": 742968,
+      "sha256": "1491bae35294e86c7003595a3cc9a3d2499cc3ee7b0635d07f9e5b8712ac1adb",
+      "entries": 7
+    },
+    "heritage-8.js": {
+      "bytes": 807548,
+      "sha256": "002d4083851e33f80a9efa3c23fcd2facef14217953448f1a217de971186f622",
+      "entries": 18
+    },
+    "heritage-9.js": {
+      "bytes": 68540,
+      "sha256": "ff0e3d855c4bdb8a6680d05375912d9285f81810fbfc58398358ba26e24b0a84",
+      "entries": 3
+    },
+    "industry-1.js": {
+      "bytes": 785384,
+      "sha256": "059844868027d96fa305a2177278376ce682643986e379d6030de13eda027b3b",
+      "entries": 42
+    },
+    "industry-2.js": {
+      "bytes": 810288,
+      "sha256": "a2b9789c6351f1a411725add9d239bc7c33365e6767a78f494f8bac0c1e854dd",
+      "entries": 23
+    },
+    "industry-3.js": {
+      "bytes": 16984,
+      "sha256": "7500ae765faffe86c105a18b90214b3acf2d1765785575836ace24b7e658c2ad",
+      "entries": 1
+    },
+    "map-data.js": {
+      "bytes": 38480,
+      "sha256": "5e3fa551c9083980c0396a6b34cd8a1a4d4b2a05456e4ec251912691ba3bfdb5",
+      "entries": 5
+    },
+    "public-1.js": {
+      "bytes": 788268,
+      "sha256": "c63b8f7ef4651bf6e22c938ceb50c0b2e46d8f6cbe07df45f7196865c3dd5d7a",
+      "entries": 22
+    },
+    "public-2.js": {
+      "bytes": 363732,
+      "sha256": "495f7c65f169083a6ecf968ce8dcd21357f530f50178f62ddb32149437e78a5b",
+      "entries": 10
+    },
+    "terrain.js": {
+      "bytes": 769640,
+      "sha256": "4f2f9ae5e4dc21506d353da17378f4ac966f01028fbbbe492e146d74d0fdce0c",
+      "entries": 36
+    },
+    "transport.js": {
+      "bytes": 185216,
+      "sha256": "1d8ad86549a535e4c307eb8ee34a375f7a6b9283b1420a6d5eef463ad166d3ae",
+      "entries": 14
+    },
+    "character-pe-long-expressions.js": {
+      "bytes": 380879,
+      "sha256": "1eaa7687893cfcb7841bdadbc41a67f0c752543e3050d2026739ff8c65e876e2",
+      "entries": 1
+    },
+    "character-pe-long-poses.js": {
+      "bytes": 723263,
+      "sha256": "62e229a73c3a5cacc6c7c3391ebc98085139e023c94211719f4f11d43aeb4e00",
+      "entries": 1
+    },
+    "character-pe-long-walk.js": {
+      "bytes": 186751,
+      "sha256": "249bd4c59215951b823c6ff66cfc440e2f0ff5c0a6a4dcf16ac49bf1fd2fb811",
+      "entries": 1
+    },
+    "character-pe-long-bag-poses.js": {
+      "bytes": 725795,
+      "sha256": "3bb81d10df61def4035c46405f215da461c0e174624686bb25ec7fc6b46f4f1e",
+      "entries": 1
+    },
+    "character-pe-long-bag-walk.js": {
+      "bytes": 188635,
+      "sha256": "7ef8c3c62725c37b05de9ed8577b7fd9867f586fa019dbb3782844e6bbbe8d4f",
+      "entries": 1
+    },
+    "character-pe-short-expressions.js": {
+      "bytes": 376603,
+      "sha256": "d6931bb1ad884625fb31a62edb038b492ec0ca539d9d47068980e6e710e7cd9e",
+      "entries": 1
+    },
+    "character-pe-short-poses.js": {
+      "bytes": 750839,
+      "sha256": "3d83f09cd82bb9714ec7774b4480bb4ced9244995248c46a4d3458ab9765f4b5",
+      "entries": 1
+    },
+    "character-pe-short-walk.js": {
+      "bytes": 194327,
+      "sha256": "bc3f4ad9cad2a8f0689fb7a2954dad22c59db1b7bcdc649fc463d80388cefa8c",
+      "entries": 1
+    },
+    "character-pe-short-bag-poses.js": {
+      "bytes": 753887,
+      "sha256": "08ad26fef9b184e713b57abd3464a964fffa74b05bc3b5fe7b2d148f4be100af",
+      "entries": 1
+    },
+    "character-pe-short-bag-walk.js": {
+      "bytes": 198943,
+      "sha256": "77d6cc483a09859a0c7d680ace6b760bb0cf5c1d265cda1a263416ff68b8d534",
+      "entries": 1
+    },
+    "character-summer-expressions.js": {
+      "bytes": 439875,
+      "sha256": "690da66d1b7a4ebc1ad9cd1c999edf184723792fd032056104cfbe1a28990298",
+      "entries": 1
+    },
+    "character-summer-poses.js": {
+      "bytes": 752479,
+      "sha256": "90351d28b1700b61c41c1faee4cccfe7ce2ecb530f08fe9472ded3779cd18348",
+      "entries": 1
+    },
+    "character-summer-walk.js": {
+      "bytes": 195055,
+      "sha256": "3f3dcd83f57dfe19de6107d6dec917b828ff8c2ce220b66ce7ce19b6151dc3b4",
+      "entries": 1
+    },
+    "character-summer-bag-poses.js": {
+      "bytes": 754439,
+      "sha256": "e63d5b84cf10fc8d9178ee4895e7dd17024a7358469662071b2f4f7963806eed",
+      "entries": 1
+    },
+    "character-summer-bag-walk.js": {
+      "bytes": 197751,
+      "sha256": "5eb59118f2d9309c90185920e9a34e150083b89ab54ef4997360434bd568d381",
+      "entries": 1
+    },
+    "character-winter-expressions.js": {
+      "bytes": 401571,
+      "sha256": "e0bbb2ad84bb15e3b5db1b412f6c99e79c89e4edb006e7aa0b969aacd82531a8",
+      "entries": 1
+    },
+    "character-winter-poses.js": {
+      "bytes": 746651,
+      "sha256": "3bc7851feaf5405c4dfab12cf046ef7e40d1832bbae34e51efaf4bc282768ad0",
+      "entries": 1
+    },
+    "character-winter-walk.js": {
+      "bytes": 190183,
+      "sha256": "4f1ba134cf30bb7aacb603e3636a917a6e4d79b1ea3b52bd4c22ae55a9a441ea",
+      "entries": 1
+    },
+    "character-winter-bag-poses.js": {
+      "bytes": 750347,
+      "sha256": "abe8a4d4f9f0fca197c56b36466294a185a098bb73c31459c9bb8a450ba3cac8",
+      "entries": 1
+    },
+    "character-winter-bag-walk.js": {
+      "bytes": 194823,
+      "sha256": "6711c2394b8a549ae4b98b7d91c2ee0d1e91a99fa383a8862689e89784723672",
+      "entries": 1
+    }
+  }
+}
