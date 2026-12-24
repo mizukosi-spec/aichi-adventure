@@ -7909,7 +7909,7 @@ function signboard(c,x,y,type){
 function partyPos(){return data.scene==='town'?data.lpos:data.pos}
 function validFollower(q){
  if(!q||q.scene!==data.scene||near(q,partyPos())!==1)return false;
- if(data.scene==='town'){const m=buildTown(byName.get(data.town));return [1,2,8].includes(townTile(m,q.x,q.y))&&!m.points.some(n=>n.x===q.x&&n.y===q.y)}
+ if(data.scene==='town'){const m=buildTown(byName.get(data.town));return [1,2,8].includes(townTile(m,q.x,q.y))&&!m.points.some(n=>townResidentOccupies(n,q.x,q.y))}
  return canWorld(q.x,q.y)&&!townAt.has(q.y*W+q.x)
 }
 function updateFollower(){
@@ -12642,7 +12642,7 @@ function blockMessage(x,y){let k=tile(x,y);return k===3?'山は通れないよ�
 const movement={'8':[0,-1],'2':[0,1],'4':[-1,0],'6':[1,0]};
 function move(k,now=performance.now()){if(modal||mobTrip())return false;let [dx,dy]=movement[k];dir=k;const old={...partyPos()},previousFollower=updateFollower();
  if(data.scene==='world'){let x=data.pos.x+dx,y=data.pos.y+dy;if(!mobCanMove(x,y)){let m=mobBlock(x,y);if(m!==lastBlock)notice(m);lastBlock=m;drawMap();return false}data.pos={x,y};lastBlock='';interactionLock=false;logMoveProof(x,y);mobRecordStep(old,data.pos);followFrom(old,previousFollower,now);let t=townAt.get(y*W+x);if(t){enterTown(t);return true}}
- else{let m=buildTown(byName.get(data.town));let x=data.lpos.x+dx,y=data.lpos.y+dy;if((y===m.th-1&&x>=14&&x<=16)||(y===m.th&&x>=14&&x<=16)){exitTown();return true}let k=townTile(m,x,y);if(![1,2,8].includes(k)||m.points.some(n=>n.x===x&&n.y===y)){lastBlock='';drawMap();return false}data.lpos={x,y};followFrom(old,previousFollower,now);interactionLock=false}
+ else{let m=buildTown(byName.get(data.town));let x=data.lpos.x+dx,y=data.lpos.y+dy;if((y===m.th-1&&x>=14&&x<=16)||(y===m.th&&x>=14&&x<=16)){exitTown();return true}let k=townTile(m,x,y);if(![1,2,8].includes(k)||m.points.some(n=>townResidentOccupies(n,x,y))){lastBlock='';drawMap();return false}data.lpos={x,y};followFrom(old,previousFollower,now);interactionLock=false}
  refresh();drawMap(now);updateHint();save();return true}
 function interaction(){if(modal)return;if(mobTrip()){mobRequestStop();return}
  if(data.scene==='world'){let t=townAt.get(data.pos.y*W+data.pos.x);if(t){enterTown(t);return}const hs=heritageAccess();if(hs&&heritageVisit(hs))return;if(logInspectProof())return;let crop=nearestCrop(data.pos),industry=nearestIndustry(data.pos);if(industry&&near(industry,data.pos)===0){inspectIndustry(industry);return}if(crop&&near(crop,data.pos)===0){inspectCrop(crop);return}const rice=questRiceAt(data.pos);if(rice){inspectQuestRice(rice);return}let b=nearestBridge(data.pos.x,data.pos.y);if(b&&near(b,data.pos)<=1){openTalk(b.name,b.river+'を渡る'+b.road+'の橋だよ。',null,0,null,0,['橋・高架データから場所を推定。橋の名称は未表示。']);return}
@@ -13017,6 +13017,11 @@ function pubDraw(c,x,y,n){
 function futureDraw(c,x,y,n){
  townResidentDecoration(c,x,y,n);
  if(labels&&near(n,data.lpos)<=3)label(c,n.name,x+8,y-8)
+}
+</script>
+<script>
+function townResidentOccupies(n,x,y,now=performance.now()){
+ return n.x===x&&n.y===y||!!(n._residentStep&&now<n._residentStep.end&&n._residentStep.fromX===x&&n._residentStep.fromY===y)
 }
 </script>
 </body></html>
