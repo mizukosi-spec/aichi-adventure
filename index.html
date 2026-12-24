@@ -6656,13 +6656,8 @@ function resDraw(c,x,y,n,now=performance.now()){
  if(distance<=4)direction=Math.abs(dx)>Math.abs(dy)?(dx>0?1:2):(dy>0?0:3);
  const seed=parseInt(String(r.id).slice(-1),10)||0;
  const frame=distance<=4?Math.floor(now/220)%3:((Math.floor(now/760)+seed)%6===0?1:0);
- const mult=Math.max(1,Math.floor(tilePixels/48)),size=48*mult/renderScale;
- pixelBlit(c,resModernSprite(r,direction,frame),x+8-size/2,y+16-size,mult);
- const state=resRec(r);
- rect(c,x+4,y-6,8,7,'#30433e');rect(c,x+5,y-5,6,5,state.done?'#8ec57a':state.met?'#e7dca3':'#f7d078');
- if(state.done){rect(c,x+6,y-3,1,2,'#2d593c');rect(c,x+7,y-2,1,1,'#2d593c');rect(c,x+8,y-4,1,2,'#2d593c');rect(c,x+9,y-5,1,2,'#2d593c')}
- else if(state.met){for(let i=0;i<3;i++)rect(c,x+5+i*2,y-2,1,1,'#5a5242')}
- else{rect(c,x+7,y-5,2,3,'#6b462f');rect(c,x+7,y-1,2,1,'#6b462f')}
+ const mult=heroScale(),rs=renderScale;
+ pixelBlit(c,resModernSprite(r,direction,frame),x+8-24*mult/rs,y+15.5-45*mult/rs,mult);
  if(labels&&near(n,data.lpos)<=3)label(c,r.name,x+8,y-8)
 } let resCursor=0,resFilter=0,resTown='',resPerson=null,resTopic=0,resPick=0,resChoice=0,resFeedback=null,resParent=null,resFromField=false;
 function resIsModal(m){return ['resList','resTown','resPerson','resTalk','resQuiz','resSources'].includes(m)}
@@ -6789,12 +6784,7 @@ function pubSprite(i){
  PUB_ART.set(i,cv);return cv;
 }
 function pubDraw(c,x,y,n){
- const r=PUB_TOWNS.get(n.town).filter(r=>r.hub===n.hub),done=r.every(r=>pubRec(r).done),seen=r.some(r=>pubRec(r).seen),mult=Math.max(1,Math.floor(tilePixels/32)),size=32*mult/renderScale;
  townResidentDecoration(c,x,y,n);
- rect(c,x+4,y-6,8,7,'#30433e');rect(c,x+5,y-5,6,5,done?'#8ed28a':seen?'#efe3b0':'#8ac8dc');
- if(done){rect(c,x+6,y-3,1,2,'#315a43');rect(c,x+7,y-2,1,1,'#315a43');rect(c,x+8,y-4,1,2,'#315a43');rect(c,x+9,y-5,1,2,'#315a43')}
- else if(seen){for(let i=0;i<3;i++)rect(c,x+5+i*2,y-2,1,1,'#364b53')}
- else{rect(c,x+7,y-5,2,3,'#325665');rect(c,x+7,y-1,2,1,'#325665')}
  if(labels&&near(n,data.lpos)<=3)label(c,n.name,x+8,y-8)
 }
 
@@ -6933,11 +6923,8 @@ function futureSprite(level){
  if(level){p(15,1,1,6,ink);p(16,1,8,4,'#e0c36f');p(16,1,7,1,'#f7e3ac');p(2,21,4,5,'#597e4f');p(1,20,6,3,'#75a66e');p(26,22,4,5,'#59845b');p(25,21,6,3,'#9ec274');p(3,22,1,1,'#e7b974');p(28,23,1,1,'#e7b974')}
  FUTURE_ART.set(level,cv);return cv
 }
-function futureDraw(c,x,y,n){let rec=futureRec(FUTURE_TOWNS.get(n.town)),done=!!rec.last,mult=Math.max(1,Math.floor(tilePixels/32)),size=32*mult/renderScale;
- townResidentDecoration(c,x,y,n);rect(c,x+4,y-6,8,7,'#30433e');rect(c,x+5,y-5,6,5,done?'#8ed28a':rec.seen?'#efe3b0':'#8ac8dc');
- if(done){rect(c,x+6,y-3,1,2,'#315a43');rect(c,x+7,y-2,1,1,'#315a43');rect(c,x+8,y-4,1,2,'#315a43');rect(c,x+9,y-5,1,2,'#315a43')}
- else if(rec.seen){for(let i=0;i<3;i++)rect(c,x+5+i*2,y-2,1,1,'#364b53')}
- else{rect(c,x+7,y-5,2,3,'#325665');rect(c,x+7,y-1,2,1,'#325665')}
+function futureDraw(c,x,y,n){
+ townResidentDecoration(c,x,y,n);
  if(labels&&near(n,data.lpos)<=3)label(c,n.name,x+8,y-8)
 }
 
@@ -13020,13 +13007,13 @@ for(const key of ['measureText','fillText','strokeText']){
 function townResidentDecoration(c,x,y,n){
  const list=RES_TOWNS.get(data.town)||[];
  const seed=String(n.name||n.type||'resident').split('').reduce((a,ch)=>a+ch.charCodeAt(0),0);
- const r=list[seed%Math.max(1,list.length)]; if(!r)return;
+ const r=list[seed%Math.max(1,list.length)];if(!r)return;
  const dist=near(n,data.lpos),dx=data.lpos.x-n.x,dy=data.lpos.y-n.y;
  let d=(seed>>2)%4;
  if(dist<=4)d=Math.abs(dx)>Math.abs(dy)?(dx>0?1:2):(dy>0?0:3);
  const f=dist<=4?Math.floor(performance.now()/260)%3:((Math.floor(performance.now()/900)+(seed%7))%9===0?1:0);
- const mult=Math.max(1,Math.floor(tilePixels/48)),size=48*mult/renderScale;
- pixelBlit(c,resModernSprite(r,d,f),x+8-size/2,y+16-size,mult);
+ const mult=heroScale(),rs=renderScale;
+ pixelBlit(c,resModernSprite(r,d,f),x+8-24*mult/rs,y+15.5-45*mult/rs,mult);
 }
 </script>
 </body></html>
