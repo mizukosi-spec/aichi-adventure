@@ -6714,7 +6714,8 @@ function pubSprite(i){
 }
 function pubDraw(c,x,y,n){
  const r=PUB_TOWNS.get(n.town).filter(r=>r.hub===n.hub),done=r.every(r=>pubRec(r).done),seen=r.some(r=>pubRec(r).seen),mult=Math.max(1,Math.floor(tilePixels/32)),size=32*mult/renderScale;
- townResidentDecoration(c,x,y,n);\n rect(c,x+4,y-6,8,7,'#30433e');rect(c,x+5,y-5,6,5,done?'#8ed28a':seen?'#efe3b0':'#8ac8dc');
+ townResidentDecoration(c,x,y,n);
+ rect(c,x+4,y-6,8,7,'#30433e');rect(c,x+5,y-5,6,5,done?'#8ed28a':seen?'#efe3b0':'#8ac8dc');
  if(done){rect(c,x+6,y-3,1,2,'#315a43');rect(c,x+7,y-2,1,1,'#315a43');rect(c,x+8,y-4,1,2,'#315a43');rect(c,x+9,y-5,1,2,'#315a43')}
  else if(seen){for(let i=0;i<3;i++)rect(c,x+5+i*2,y-2,1,1,'#364b53')}
  else{rect(c,x+7,y-5,2,3,'#325665');rect(c,x+7,y-1,2,1,'#325665')}
