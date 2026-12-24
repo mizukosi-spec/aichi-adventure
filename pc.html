@@ -12972,7 +12972,7 @@ function townResidentMovementTick(now=performance.now()){
   if(n._residentStep)delete n._residentStep;
   if(!Number.isFinite(n._residentNext)){n._residentNext=now+900+Math.random()*3800;continue}
   if(now<n._residentNext)continue;
-  const dirs=[{dx:0,dy:-1,d:3},{dx:1,dy:0,d:2},{dx:0,dy:1,d:0},{dx:-1,dy:0,d:1}];
+  const dirs=[{dx:0,dy:-1,d:3},{dx:1,dy:0,d:1},{dx:0,dy:1,d:0},{dx:-1,dy:0,d:2}];
   for(let j=dirs.length-1;j>0;j--){const k=Math.floor(Math.random()*(j+1));[dirs[j],dirs[k]]=[dirs[k],dirs[j]]}
   const options=dirs.filter(q=>{
    const x=n.x+q.dx,y=n.y+q.dy,k=townTile(map,x,y);
