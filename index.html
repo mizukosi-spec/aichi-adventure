@@ -9020,12 +9020,7 @@ function town34DrawDecor(c,map,ox,oy){
  const sx=(30-ox)*ts,sy=(13-oy)*ts;rect(c,sx+1,sy+6,12,4,'#c39b57');rect(c,sx+1,sy+7,10,2,'#f5e0a0');rect(c,sx+9,sy+4,3,8,'#f5e0a0');rect(c,sx+12,sy+7,2,2,'#f5e0a0');
  if(labels&&data.lpos.x>=27&&data.lpos.x<=34)label(c,'見学地区 →',(30-ox)*ts+8,(12-oy)*ts-5,'target');if(labels&&data.lpos.x>=47&&data.lpos.x<=55)label(c,'名所広場 →',(52-ox)*ts+8,(12-oy)*ts-5,'target')
 }
-function town34DrawSign(c,x,y,n){
- const palette={farm:'#829e5c',industry:'#a3a6a1',culture:'#be9260',traffic:'#75a7b6',land:'#7ca270',life:'#bc9d75',welcome:'#dfbf78',landmark:'#e3b65e'};
- rect(c,x+6,y+7,4,8,'#5d5741');rect(c,x+3,y+13,10,2,'#75644a');rect(c,x+1,y+1,14,10,'#3b4c40');
- rect(c,x+2,y+2,12,8,palette[n.zone]);rect(c,x+3,y+3,10,1,'#f4eac7');rect(c,x+4,y+5,8,1,'#f4eac7');rect(c,x+4,y+7,6,1,'#f4eac7');
- if(labels&&x>=-18&&x<=cols*ts+18&&y>=0&&y<=rows*ts+16)label(c,n.name,x+8,y-5,n.zone==='welcome'?'target':'normal')
-}
+function town34DrawSign(c,x,y,n){townResidentDecoration(c,x,y,n);if(labels&&x>=-18&&x<=cols*ts+18&&y>=0&&y<=rows*ts+16)label(c,n.name,x+8,y-5,n.zone==='welcome'?'target':'normal')}
 function town34Talk(t,n){
  if(n.zone==='landmark'){lm341Talk(t);return}
  const p=town34Profile(t),e=eduValue(t),notes=[];let body='';
@@ -12595,7 +12590,7 @@ function paintScenery(c,ox,oy,map){
   const indTown=IND.municipalities[data.town];
   if(showIndustry&&indTown&&!Object.keys(indTown.placed).length&&indTown.products.length)fitAsset(c,'ind'+indTown.products[0],(8-ox)*ts,(12-oy)*ts,2*ts,2*ts,'center');
   town34DrawDecor(c,map,ox,oy);
-  for(let n of map.points){let x=(n.x-ox)*ts,y=(n.y-oy)*ts;if(n.type==='town34'){town34DrawSign(c,x,y,n);continue}if(n.type==='futureOffice'){futureDraw(c,x,y,n);continue}if(n.type==='publicHub'){pubDraw(c,x,y,n);continue}if(n.type==='resident'){resDraw(c,x,y,n);continue}signboard(c,x,y,n.type);if(n.type==='development'){rect(c,x+3,y+1,10,7,'#4f713b');rect(c,x+5,y+3,6,3,'#f5dc93')}else if(n.type==='logistics'){rect(c,x+2,y+2,12,9,'#28576a');rect(c,x+4,y+4,8,6,'#d9af6d');rect(c,x+7,y+4,2,6,'#92683e')}if(n.type==='job'){rect(c,x+1,y+1,14,11,'#5a4837');rect(c,x+2,y+2,12,9,'#e5bd78');rect(c,x+4,y+4,8,5,'#966d42');rect(c,x+5,y+3,6,2,'#f2e5ae');rect(c,x+7,y+5,2,3,'#f5e3b5')}if(labels)label(c,n.name,x+8,y-7)}
+  for(let n of map.points){let x=(n.x-ox)*ts,y=(n.y-oy)*ts;if(n.type==='town34'){town34DrawSign(c,x,y,n);continue}if(n.type==='futureOffice'){futureDraw(c,x,y,n);continue}if(n.type==='publicHub'){pubDraw(c,x,y,n);continue}if(n.type==='resident'){resDraw(c,x,y,n);continue}townResidentDecoration(c,x,y,n);if(labels)label(c,n.name,x+8,y-7)}
   mobTownDecor(c,ox,oy);heritageTownDecor(c,ox,oy);label(c,'外へ',(map.exit.x-ox+.5)*ts,(map.exit.y-oy)*ts+6);
  }
 }
@@ -13014,4 +13009,17 @@ for(const key of ['measureText','fillText','strokeText']){
 }
 })();
 
-</script></body></html>
+</script><script>
+function townResidentDecoration(c,x,y,n){
+ const list=RES_TOWNS.get(data.town)||[];
+ const seed=String(n.name||n.type||'resident').split('').reduce((a,ch)=>a+ch.charCodeAt(0),0);
+ const r=list[seed%Math.max(1,list.length)]; if(!r)return;
+ const dist=near(n,data.lpos),dx=data.lpos.x-n.x,dy=data.lpos.y-n.y;
+ let d=(seed>>2)%4;
+ if(dist<=4)d=Math.abs(dx)>Math.abs(dy)?(dx>0?1:2):(dy>0?0:3);
+ const f=dist<=4?Math.floor(performance.now()/260)%3:((Math.floor(performance.now()/900)+(seed%7))%9===0?1:0);
+ const mult=Math.max(1,Math.floor(tilePixels/48)),size=48*mult/renderScale;
+ pixelBlit(c,resModernSprite(r,d,f),x+8-size/2,y+16-size,mult);
+}
+</script>
+</body></html>
