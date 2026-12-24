@@ -1,0 +1,31 @@
+name: Align resident facing with movement
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/resident-facing-once.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: resident-step-release
+  cancel-in-progress: false
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Align sprite directions
+        run: node .release-resident-facing.mjs
+      - name: Commit source and remove temporary release files
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm .release-resident-facing.mjs .github/workflows/resident-facing-once.yml
+          git add index.html pc.html school-update.json
+          git commit -m 'Ver.3.4.41: align resident sprite facing with each step'
+          git push origin HEAD:main
