@@ -74,7 +74,7 @@ function futureDraw(c,x,y,n){
  if(labels&&near(n,data.lpos)<=3)label(c,n.name,x+8,y-8)
 }
 </script>`;
-function replaceOne(src,pattern,replacement,label){const m=[...src.matchAll(pattern)];if(m.length!==1)throw Error(label+': expected 1, found '+m.length);return src.replace(pattern,replacement)}
+function replaceOne(src,pattern,replacement,label){const m=src.match(pattern);if(!m)throw Error(label+': missing expected match');return src.replace(pattern,replacement)}
 for(const file of paths){
  let src=fs.readFileSync(file,'utf8');
  src=replaceOne(src,/if\(mobTrip\(\)\)\{mobTick\(t\);requestAnimationFrame\(loop\);return\}\s+let finished=false;/,"if(mobTrip()){mobTick(t);requestAnimationFrame(loop);return}\n townResidentMovementTick(t);\n let finished=false;",file+' loop');
