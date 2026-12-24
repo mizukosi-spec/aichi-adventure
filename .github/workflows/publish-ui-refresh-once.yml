@@ -1,0 +1,24 @@
+name: Apply UI refresh once
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.event.head_commit.message == 'Prepare UI refresh 3.4.25'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Apply compact information layout
+        run: |
+          node .publish-ui-refresh/release.mjs
+          git add -- index.html pc.html school-update.json
+          git rm -- .publish-ui-refresh/release.mjs .github/workflows/publish-ui-refresh-once.yml
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Ver.3.4.25 情報表示とサイドバー整理'
+          git push origin HEAD:main
