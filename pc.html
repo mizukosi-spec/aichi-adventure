@@ -3933,6 +3933,34 @@ header .headstatus .stat{min-width:0}
 
 </style>
 <style id="aichi-screen-fit-v3-4-53">
+/* Keep the profile chooser usable even with several saved adventurers. */
+#profileOverlay{overflow:hidden}
+.profile-card{display:flex;flex-direction:column;gap:4px;overflow:hidden;padding:clamp(9px,1.8vw,18px)}
+.profile-card>h2,.profile-card>p{flex:0 0 auto;margin:0;line-height:1.4}
+.profile-card #profileChoose:not([hidden]){display:flex;flex-direction:column;gap:4px;min-height:0;flex:0 1 auto}
+.profile-card #aichi-profile-pair{flex:0 0 auto}
+.profile-card #aichi-profile-pair canvas{max-height:clamp(40px,10dvh,78px);width:auto!important;object-fit:contain}
+.profile-card #aichi-profile-pair .aichi-character-pair{padding:3px;gap:5px}
+.profile-card #profileList{flex:0 1 auto;min-height:0;max-height:35dvh;margin:0}
+.profile-card .profile-choice{min-height:44px;padding:5px 7px}
+.profile-card .profile-choice .aichi-character-pair canvas{height:34px;width:auto;max-height:34px}
+.profile-card #aichiProfilePager{flex:0 0 auto;margin:0}
+.profile-card #profileChoose>.profile-actions{flex:0 0 auto;margin:0;grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}
+.profile-card #profileChoose>p{flex:0 0 auto;margin:0;font-size:12px;line-height:1.35}
+.profile-card #profileMessage:empty{display:none}
+.profile-card:has(#profileForm:not([hidden])){overflow:auto}
+@media(max-height:480px){
+ #profileOverlay{padding:8px}
+ .profile-card{max-height:calc(100dvh - 16px);width:min(670px,100%);padding:8px;gap:3px}
+ .profile-card>p{font-size:12px}
+ .profile-card #profileChoose:not([hidden]){gap:3px}
+ .profile-card #profileChoose>.profile-actions{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .profile-card #profileChoose>.profile-actions button{min-height:44px;padding:4px 6px}
+ .profile-card #aichi-profile-pair canvas{max-height:40px}
+ .profile-card #profileList{max-height:32dvh}
+ .profile-card #profileChoose>p{font-size:11px}
+}
+
 /* Ver.3.4.53 — shared screen-fit pagination. No game data or shortcuts changed. */
 #overlay{overflow:hidden!important}
 #dialog.screen-fit{
