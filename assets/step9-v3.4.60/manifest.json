@@ -1,0 +1,732 @@
+{
+  "schema": 1,
+  "version": "3.4.60",
+  "files": {
+    "assets/step9-v3.4.60/heritage-00-03-00.js": {
+      "kind": "webp",
+      "keys": [
+        "H063"
+      ],
+      "bytes": 97248,
+      "sha256": "ac3a274e7651e0faa4457c9a2dc88da26ffd785de1aa797f84ee45d20051d723",
+      "integrity": "sha384-sCh3tlhWZmZcs7jMRlHJ3LfLTDu1SghIf+7TZxT4cCNPRSRV/AkWwPwH16IlKloG"
+    },
+    "assets/step9-v3.4.60/heritage-01-01-00.js": {
+      "kind": "webp",
+      "keys": [
+        "H033",
+        "H097"
+      ],
+      "bytes": 174013,
+      "sha256": "f762f441a5feae6e4fc92777309189d5654a0eb02a43237a16004f30d069bcbe",
+      "integrity": "sha384-hTNqsumDsXXxCWMKPO5g4ATGBjmek6a7Zk7siLGlS5OvTUPNm6vn6TFGmbS0v+K+"
+    },
+    "assets/step9-v3.4.60/heritage-01-02-00.js": {
+      "kind": "webp",
+      "keys": [
+        "H047",
+        "H089"
+      ],
+      "bytes": 156069,
+      "sha256": "5141e54716030bd92c8a1bcd9fd269eedf35fe6a3fd6be6fc955737a1f196e72",
+      "integrity": "sha384-CqF32lcXtxEQrlCk+A0OlvioYRGULbMckij9mb7u/FhSbVEpygvy9060pTswbnAP"
+    },
+    "assets/step9-v3.4.60/heritage-01-03-00.js": {
+      "kind": "webp",
+      "keys": [
+        "H017",
+        "H039",
+        "H055",
+        "H065"
+      ],
+      "bytes": 346443,
+      "sha256": "2a67c9434274fe8b983aebd94f56504a31a5921dcf83bb0718ee1d7606296684",
+      "integrity": "sha384-Y7ZQ3pYoBHj1E53fVk6SNkfYodtdvpcuDc/jQ2wOFWissZhxLqDMdYyQBtNpMkqj"
+    },
+    "assets/step9-v3.4.60/heritage-01-03-01.js": {
+      "kind": "webp",
+      "keys": [
+        "H067",
+        "H069",
+        "H073",
+        "H085"
+      ],
+      "bytes": 297975,
+      "sha256": "e6af21d6f05b9e947ffcefe703ab0964000b12d7f68b6871c9425cfefa549b1d",
+      "integrity": "sha384-UwGr4z3HVFRtkZuqxd90OT7q9YaygGUvMtb4USbdZxDkZzpN/VpA8HhMyKZqAHqZ"
+    },
+    "assets/step9-v3.4.60/heritage-01-03-02.js": {
+      "kind": "webp",
+      "keys": [
+        "H087"
+      ],
+      "bytes": 52996,
+      "sha256": "14684b5927ff8dad816869778f6004a590e1b2a43629e23039421a43c119f6b7",
+      "integrity": "sha384-LFaAsGml+iDCBYha6lCB0iAmlaV2lYfSoWVJi3KnMRHn5d2C0x9TkJ5aHocaAv5n"
+    },
+    "assets/step9-v3.4.60/heritage-01-04-00.js": {
+      "kind": "webp",
+      "keys": [
+        "H007",
+        "H035",
+        "H081",
+        "H083"
+      ],
+      "bytes": 358187,
+      "sha256": "54c2e59cb9c61d9cd4cf7a1491011e3ac766b0e401357643f818a0aebac7b17b",
+      "integrity": "sha384-/e8WRaGf0MqXYM6dmzO2bT3AfSP8Gwp5uPq8WcBcqC3t/5KmSG7tJJkIz/pidRu/"
+    },
+    "assets/step9-v3.4.60/heritage-02-00-00.js": {
+      "kind": "webp",
+      "keys": [
+        "H061"
+      ],
+      "bytes": 68932,
+      "sha256": "d174bc7b11c4e39ff3c0974de39a1114341caca5138062ad55a588a627fc9e40",
+      "integrity": "sha384-8jvVUk/j4vJY5E1j3DqBDyJ0Yr7SDELNnVCJkzLXGq6gxE5Pc+RzMQ0+hArq0P0E"
+    },
+    "assets/step9-v3.4.60/heritage-02-01-00.js": {
+      "kind": "webp",
+      "keys": [
+        "H012",
+        "H019",
+        "H027",
+        "H095"
+      ],
+      "bytes": 302887,
+      "sha256": "d57a04192d0dc544b125d48a76a40f9e2f5e19925f93e74b3d3a44ac8ea79bce",
+      "integrity": "sha384-OrpOWyl86gWIK+S1lux8pOsXOr4ylRpuwCTI+AOCGcbKeAgoT6jvxcRJT222oyJ+"
+    },
+    "assets/step9-v3.4.60/heritage-02-01-01.js": {
+      "kind": "webp",
+      "keys": [
+        "H099"
+      ],
+      "bytes": 58736,
+      "sha256": "f04ea5c3d34e26400ecfe6819214c628d83ec2e1b45afd8259330e9a0ea1912e",
+      "integrity": "sha384-te8qFcJInzPY0/87VsmRq98KVctSqifiXysxNmTgmAYfVwz+3BRhD4yPfr23NzDX"
+    },
+    "assets/step9-v3.4.60/heritage-02-02-00.js": {
+      "kind": "webp",
+      "keys": [
+        "H021",
+        "H026",
+        "H043",
+        "H046"
+      ],
+      "bytes": 282259,
+      "sha256": "0b3296cbdcb26df62d48b7110b2be9c172c22994f7583a258526c0819cd7af86",
+      "integrity": "sha384-2xAh/U5qE2bGAl7M5LLdrPmP5BisYUthiPQI9APY/NtAEsP1bJk0ifZUOUqRsWVQ"
+    },
+    "assets/step9-v3.4.60/heritage-02-02-01.js": {
+      "kind": "webp",
+      "keys": [
+        "H049",
+        "H053",
+        "H057",
+        "H071"
+      ],
+      "bytes": 319515,
+      "sha256": "0f4816642ab21ed8a0fd813d70e9d252d254a47e5506262db0be29bcab5bcf4b",
+      "integrity": "sha384-8D79Gy5YjwNGQOTJCA1YTiH3qxicf5VjCGyJrxRcbCBE4vW1ah0dBca5ws7DC3o+"
+    },
+    "assets/step9-v3.4.60/heritage-02-02-02.js": {
+      "kind": "webp",
+      "keys": [
+        "H077",
+        "H091",
+        "H093"
+      ],
+      "bytes": 269806,
+      "sha256": "f6779eea2a5c7d3945fa94df9835610e09194e4f274ef38d64be25813e8ea33e",
+      "integrity": "sha384-PZ0Q/NV1xJJVrwJbQsRy/2wUez3TSGjocZk7DL/xoSFfnx4OsXY13QtarkVH9oQF"
+    },
+    "assets/step9-v3.4.60/heritage-02-03-00.js": {
+      "kind": "webp",
+      "keys": [
+        "H001",
+        "H013",
+        "H037",
+        "H051"
+      ],
+      "bytes": 304691,
+      "sha256": "1d24d5d98840324572abcab20058d11cc3880c1521f9d58f207e38b3c9357c11",
+      "integrity": "sha384-Z9mUVQrWL8E8iVV1lny8goiHXoCvbguFGk0ICwv4PbtX8WtRHCVjK4fHgZHsg8Y8"
+    },
+    "assets/step9-v3.4.60/heritage-02-03-01.js": {
+      "kind": "webp",
+      "keys": [
+        "H059",
+        "H076",
+        "H079"
+      ],
+      "bytes": 190058,
+      "sha256": "7c45154b78bc65ee0a60d5f7b36bcaeaa857789416eb4cf71d4b7f0d5eafa2f1",
+      "integrity": "sha384-LBBcR5aVLrixT+ZYCjXlb6QGHmr/02dFuc78Q9FNuFrQS7fAtr9mLHSzJl7rfYsz"
+    },
+    "assets/step9-v3.4.60/heritage-02-04-00.js": {
+      "kind": "webp",
+      "keys": [
+        "H031"
+      ],
+      "bytes": 74020,
+      "sha256": "65e51a29a4f931d7d76c526d4cccf06d454f3b4da2a9e9f90c05c2b26bb2c652",
+      "integrity": "sha384-1GSregL5rKaty1A6kreOwaIPD6ofI8tZNZZoBT4c1HXAIC/2hYNciYryi+pAVPUI"
+    },
+    "assets/step9-v3.4.60/heritage-03-01-00.js": {
+      "kind": "webp",
+      "keys": [
+        "H029",
+        "H101"
+      ],
+      "bytes": 182529,
+      "sha256": "b479dce174a14149a173c76e949db953864a8d0d31d454f4824dbd4df26b3d1b",
+      "integrity": "sha384-VJ1UIpnHZd7Q6SThLlE0c84H8s1y+lx4QfdKdfVxlxRErCuEleXPDnq10uDHgGq+"
+    },
+    "assets/step9-v3.4.60/heritage-03-02-00.js": {
+      "kind": "webp",
+      "keys": [
+        "H005"
+      ],
+      "bytes": 74556,
+      "sha256": "5b139c23a8aa77980dff5296434d9922b7536195376aa17af3269b6e492a16c5",
+      "integrity": "sha384-KkE+pvVsO19tqprkEoLMxYt3MDR5urH8ICd6ExXt+1AzYLpLI+0f6hkJ5m4J8a6q"
+    },
+    "assets/step9-v3.4.60/heritage-03-03-00.js": {
+      "kind": "webp",
+      "keys": [
+        "H009"
+      ],
+      "bytes": 68788,
+      "sha256": "f68b1617fa4a905e91b846a98fb49e602f41bb6cd6d9343b30e97236a48addb3",
+      "integrity": "sha384-aor7WsLVjD9ek2oAIBz+kww/gicNnQ0OQ/r7tu/2SKoK9gJImz3aK5Y3DjIZ3fVR"
+    },
+    "assets/step9-v3.4.60/heritage-04-01-00.js": {
+      "kind": "webp",
+      "keys": [
+        "H003",
+        "H015"
+      ],
+      "bytes": 155113,
+      "sha256": "924d6bae266e5717ed41256645a7ff393552d0cfe76d9cfca4ca6863e8b84a51",
+      "integrity": "sha384-r9b/c/nv2oSyKMIpqF/ua7+1CK6CUNZo5FyjGJs5A0lu6FJ4ntJJWHaVYyAp8qjk"
+    },
+    "assets/step9-v3.4.60/heritage-04-03-00.js": {
+      "kind": "webp",
+      "keys": [
+        "H023"
+      ],
+      "bytes": 105740,
+      "sha256": "b56f20b7784bcd8e4213bf63b0cba68043ca7a90a774be9f2eb13897a4b43159",
+      "integrity": "sha384-kxdlWNSE0ay484MzddHY97fiBDPiWDkZ0UdfGtsxeCjy/4XWaXlEZeTE15xulwRo"
+    },
+    "assets/step9-v3.4.60/heritage-05-02-00.js": {
+      "kind": "webp",
+      "keys": [
+        "H041",
+        "H103"
+      ],
+      "bytes": 196461,
+      "sha256": "b1f1d8f676131f067e72ed144579a7928d688c91316c3bcc39c53eb7391ea74e",
+      "integrity": "sha384-uY2ATQ9qezWMSKC0AE4yr5ARX1iKISwoSFPdTtLj7bNQOdIw4ISpXy0SMhC31otw"
+    },
+    "assets/step9-v3.4.60/heritage-05-03-00.js": {
+      "kind": "webp",
+      "keys": [
+        "H107"
+      ],
+      "bytes": 79964,
+      "sha256": "b7cc19f262f89fe387a7d1d771e7f9b3baf9d6c0e24ddc683a540949dae77241",
+      "integrity": "sha384-SE+ZhAtp45wBX4C1IBxu4VKQJI4mmrhLtD2U01CPpmDSeGpriY2OZBg3i6HcpOUg"
+    },
+    "assets/step9-v3.4.60/heritage-06-02-00.js": {
+      "kind": "webp",
+      "keys": [
+        "H105"
+      ],
+      "bytes": 74048,
+      "sha256": "c24df7ddb8229f3fb577f7409ccafbecc16310cf4d5c72098b483dd9ec00bb68",
+      "integrity": "sha384-7w7kC5YU2d1mueaMYJ1aA/M8WLQnFhKsi7xMKTQCyVojZV7FJXxJJf3y4gILoLfV"
+    },
+    "assets/v3.4.12/heritage-1.js": {
+      "kind": "fallback",
+      "keys": [
+        "a_c83e0fe5429ad7e75f3bcffc",
+        "a_30d08aad3f79ecbfa14ae9ab",
+        "a_de091babd3ca16c41cb630c7",
+        "a_91c1c1aea915a032ac531a9a",
+        "a_08a10ccf80c31470a788fa2a",
+        "a_fb2c4ffe34e65d08c5157020",
+        "a_7b28959993816a52371d4bf3",
+        "a_db8d1e4986a9eb43f14d436e"
+      ],
+      "bytes": 803348,
+      "sha256": "b36ac004ebd80eb4d9a2863888f1ee8c3ebb2046935d4e2d572b8c0e82ca3772",
+      "integrity": "sha384-xrLAHB+5TTj9F5BPVKX03Va6/C7q5jFGOdAnZ9TSEes5raqg/NdHwUFy/uTH/aBX"
+    },
+    "assets/v3.4.12/heritage-2.js": {
+      "kind": "fallback",
+      "keys": [
+        "a_28a50190a6c5a0adc86a1b37",
+        "a_53c78fbf8348a41466378a25",
+        "a_50477b3da9b20e8327a24c90",
+        "a_fcc58d1b19f6c622c055425e",
+        "a_be845936bc74ac2beea36cc6",
+        "a_3b490b0fb28e9f40e532603e",
+        "a_743f6703a8ad1ccbba9ecf7a"
+      ],
+      "bytes": 800716,
+      "sha256": "02f127bfdb72c06c135422149d0b9424fd24fd18159b5d181db812cd85465913",
+      "integrity": "sha384-vO3EOI0rQILqRw0rZTuDm2aH7bNkna5z4c9TB8IgqvCxAlVFNR/edxMFSuv2vx/L"
+    },
+    "assets/v3.4.12/heritage-3.js": {
+      "kind": "fallback",
+      "keys": [
+        "a_5f7bed463f45d6255113ff20",
+        "a_47c48a90fc8aea6809a66044",
+        "a_979ba1bcf37011f4b9c873d2",
+        "a_ac62693e05648b02773086e8",
+        "a_21c30a63c63833bc513795d8",
+        "a_70b1b6c51e16800598c6659e"
+      ],
+      "bytes": 764728,
+      "sha256": "40579aca6a8ead314544fbfab726dd2fd9e9d2247cd81082211b14d90f7fd456",
+      "integrity": "sha384-WrHgqjQH8JIiQzEadWs9omscjo6pXJstFwkLkRexNki3sU/xjZikg+wG2J3VFHL0"
+    },
+    "assets/v3.4.12/heritage-4.js": {
+      "kind": "fallback",
+      "keys": [
+        "a_09ba8467657a82e50254b728",
+        "a_f2c670de51f31b5b5734b879",
+        "a_b130cea786eb9c687135a1af",
+        "a_3223fb61709202f1a65f5718",
+        "a_9c88a6841baff840dc4f890f",
+        "a_ad94ee5f35ceb6a597cf967e",
+        "a_a25452ad52940b4525a9a7f6"
+      ],
+      "bytes": 762016,
+      "sha256": "3ecc2decb322041123a1480d27074ca48d088aca01409a411b0b12168f38a1e2",
+      "integrity": "sha384-gKIjcob3mOCABMqLpm0sgIgcKNz8TCDs5Kv7K+P4nOOrTtgC1b5seVEbb0HCbhs5"
+    },
+    "assets/v3.4.12/heritage-5.js": {
+      "kind": "fallback",
+      "keys": [
+        "a_e306855b077a0effa97aeb89",
+        "a_74d9f8dbe6596ba4edb64f49",
+        "a_2cf435bb7414d476999c8371",
+        "a_ad2c01d701ad0706288200a2",
+        "a_5ca9ebb329455ad5d03e3775",
+        "a_08a1eaa7760774cad4d10653",
+        "a_5f084606422aa92925787109"
+      ],
+      "bytes": 785956,
+      "sha256": "d13741190c8b67316ab0827a3d0a4dd1a49a901aa72d4489b49755fb5e252a1b",
+      "integrity": "sha384-1l6BYDEYottfDuOUwNwjVytqW1CymCdujnW8WjPF9kd2rxmmhR7GnTAUeaYbSeEu"
+    },
+    "assets/v3.4.12/heritage-6.js": {
+      "kind": "fallback",
+      "keys": [
+        "a_de84d9e62b7fa48aa0db0c19",
+        "a_5ac80e5660dc1033f833b189",
+        "a_5d3b1de4bfc56f0d515f4e88",
+        "a_0b8963e27189505c2d522ed4",
+        "a_6d68c5178db3d1cb545092e6",
+        "a_1eac181a80978fd22627e27a",
+        "a_8e565c4ea781616e81c46ce0"
+      ],
+      "bytes": 715368,
+      "sha256": "1e11f45a303a1aa63c06366b065cf2b644e3bc9e53883e9e6323e00b0427bdf9",
+      "integrity": "sha384-vJDNVTkHsaQ4QgJ9xlNyJqqA2uTtSIBFvM5GcKW9e4FE06Xi9Ycq7oJd12eGLOwM"
+    },
+    "assets/v3.4.12/heritage-7.js": {
+      "kind": "fallback",
+      "keys": [
+        "a_3e1dde979fe40929919ba35c",
+        "a_77c250309c9cac6516a8d533",
+        "a_c89a73662561ab124810bf90",
+        "a_e8aa19ddcfa89e3244cc61aa",
+        "a_8d4f1bc7afdace620654ae8a",
+        "a_e09afaa2434f58d7f64023b4",
+        "a_ab5df140ce3d7dd5ffdb31e1"
+      ],
+      "bytes": 742968,
+      "sha256": "1491bae35294e86c7003595a3cc9a3d2499cc3ee7b0635d07f9e5b8712ac1adb",
+      "integrity": "sha384-ZDzdUwkoC0/yS6ZefAVZzzE0OhJCMzLiEK/LGr9ZRGnacl5ic+hkGeAsFX3QSAwF"
+    },
+    "assets/v3.4.12/heritage-8.js": {
+      "kind": "fallback",
+      "keys": [
+        "a_c7d0fca1eb1d7468b046661c",
+        "a_4f90b45f01b1df0271427367",
+        "a_0d205fd00771538c6e46b036",
+        "a_2f895c7099ef93fc4b44ce11",
+        "a_1910baf1227720ff0874784e",
+        "a_90d82c250a9f8aa83689ff83",
+        "a_dc968ff930526a0704f9665f",
+        "a_4c975be0e666360bc85ec42f",
+        "a_155b81a464046c85c1a57cc7",
+        "a_1f7f3f6dc8b39ac8cb953291",
+        "a_435e6981958364fe89e7f4df",
+        "a_b7b6302df42a1a7b9d460d43",
+        "a_ddb6db4a4dd5c5a82798acef",
+        "a_f4c018ef9c4834a7ac801a04",
+        "a_8cc7b25ad038f8f1675c1cb4",
+        "a_e93bd41dd97334f39a96bb58",
+        "a_0835ba1871ce4bfb33457e05",
+        "a_0ff2cacb8e267ed6b63af860"
+      ],
+      "bytes": 807548,
+      "sha256": "002d4083851e33f80a9efa3c23fcd2facef14217953448f1a217de971186f622",
+      "integrity": "sha384-e6Rt8u4q7C31akDR8GLVVMv4TkeaMhl5Yg9gweKxzh/E4M+CYRR1dI2LmDOiMfb/"
+    },
+    "assets/step9-v3.4.60/heritage-current.js": {
+      "kind": "core",
+      "keys": [
+        "a_90d82c250a9f8aa83689ff83",
+        "a_dc968ff930526a0704f9665f",
+        "a_4c975be0e666360bc85ec42f",
+        "a_155b81a464046c85c1a57cc7",
+        "a_1f7f3f6dc8b39ac8cb953291",
+        "a_435e6981958364fe89e7f4df",
+        "a_b7b6302df42a1a7b9d460d43",
+        "a_ddb6db4a4dd5c5a82798acef",
+        "a_f4c018ef9c4834a7ac801a04",
+        "a_8cc7b25ad038f8f1675c1cb4",
+        "a_e93bd41dd97334f39a96bb58",
+        "a_0835ba1871ce4bfb33457e05",
+        "a_0ff2cacb8e267ed6b63af860"
+      ],
+      "bytes": 248312,
+      "sha256": "71e5d3a482cd72f10ed63df61b40f4e4474f1808a31c5bba480eca3df26988aa",
+      "integrity": "sha384-j5g/4PpYI+2y1QoG7zwjC/azeAIPMIOcd/MvkjPHI2tc0GjsG7/GJkCSV1xPlR0K"
+    }
+  },
+  "paths": {
+    "H063": "assets/step9-v3.4.60/heritage-00-03-00.js",
+    "H033": "assets/step9-v3.4.60/heritage-01-01-00.js",
+    "H097": "assets/step9-v3.4.60/heritage-01-01-00.js",
+    "H047": "assets/step9-v3.4.60/heritage-01-02-00.js",
+    "H089": "assets/step9-v3.4.60/heritage-01-02-00.js",
+    "H017": "assets/step9-v3.4.60/heritage-01-03-00.js",
+    "H039": "assets/step9-v3.4.60/heritage-01-03-00.js",
+    "H055": "assets/step9-v3.4.60/heritage-01-03-00.js",
+    "H065": "assets/step9-v3.4.60/heritage-01-03-00.js",
+    "H067": "assets/step9-v3.4.60/heritage-01-03-01.js",
+    "H069": "assets/step9-v3.4.60/heritage-01-03-01.js",
+    "H073": "assets/step9-v3.4.60/heritage-01-03-01.js",
+    "H085": "assets/step9-v3.4.60/heritage-01-03-01.js",
+    "H087": "assets/step9-v3.4.60/heritage-01-03-02.js",
+    "H007": "assets/step9-v3.4.60/heritage-01-04-00.js",
+    "H035": "assets/step9-v3.4.60/heritage-01-04-00.js",
+    "H081": "assets/step9-v3.4.60/heritage-01-04-00.js",
+    "H083": "assets/step9-v3.4.60/heritage-01-04-00.js",
+    "H061": "assets/step9-v3.4.60/heritage-02-00-00.js",
+    "H012": "assets/step9-v3.4.60/heritage-02-01-00.js",
+    "H019": "assets/step9-v3.4.60/heritage-02-01-00.js",
+    "H027": "assets/step9-v3.4.60/heritage-02-01-00.js",
+    "H095": "assets/step9-v3.4.60/heritage-02-01-00.js",
+    "H099": "assets/step9-v3.4.60/heritage-02-01-01.js",
+    "H021": "assets/step9-v3.4.60/heritage-02-02-00.js",
+    "H026": "assets/step9-v3.4.60/heritage-02-02-00.js",
+    "H043": "assets/step9-v3.4.60/heritage-02-02-00.js",
+    "H046": "assets/step9-v3.4.60/heritage-02-02-00.js",
+    "H049": "assets/step9-v3.4.60/heritage-02-02-01.js",
+    "H053": "assets/step9-v3.4.60/heritage-02-02-01.js",
+    "H057": "assets/step9-v3.4.60/heritage-02-02-01.js",
+    "H071": "assets/step9-v3.4.60/heritage-02-02-01.js",
+    "H077": "assets/step9-v3.4.60/heritage-02-02-02.js",
+    "H091": "assets/step9-v3.4.60/heritage-02-02-02.js",
+    "H093": "assets/step9-v3.4.60/heritage-02-02-02.js",
+    "H001": "assets/step9-v3.4.60/heritage-02-03-00.js",
+    "H013": "assets/step9-v3.4.60/heritage-02-03-00.js",
+    "H037": "assets/step9-v3.4.60/heritage-02-03-00.js",
+    "H051": "assets/step9-v3.4.60/heritage-02-03-00.js",
+    "H059": "assets/step9-v3.4.60/heritage-02-03-01.js",
+    "H076": "assets/step9-v3.4.60/heritage-02-03-01.js",
+    "H079": "assets/step9-v3.4.60/heritage-02-03-01.js",
+    "H031": "assets/step9-v3.4.60/heritage-02-04-00.js",
+    "H029": "assets/step9-v3.4.60/heritage-03-01-00.js",
+    "H101": "assets/step9-v3.4.60/heritage-03-01-00.js",
+    "H005": "assets/step9-v3.4.60/heritage-03-02-00.js",
+    "H009": "assets/step9-v3.4.60/heritage-03-03-00.js",
+    "H003": "assets/step9-v3.4.60/heritage-04-01-00.js",
+    "H015": "assets/step9-v3.4.60/heritage-04-01-00.js",
+    "H023": "assets/step9-v3.4.60/heritage-04-03-00.js",
+    "H041": "assets/step9-v3.4.60/heritage-05-02-00.js",
+    "H103": "assets/step9-v3.4.60/heritage-05-02-00.js",
+    "H107": "assets/step9-v3.4.60/heritage-05-03-00.js",
+    "H105": "assets/step9-v3.4.60/heritage-06-02-00.js"
+  },
+  "originals": {
+    "H001": {
+      "key": "a_c83e0fe5429ad7e75f3bcffc",
+      "path": "assets/v3.4.12/heritage-1.js",
+      "outer": false
+    },
+    "H003": {
+      "key": "a_30d08aad3f79ecbfa14ae9ab",
+      "path": "assets/v3.4.12/heritage-1.js",
+      "outer": false
+    },
+    "H005": {
+      "key": "a_de091babd3ca16c41cb630c7",
+      "path": "assets/v3.4.12/heritage-1.js",
+      "outer": false
+    },
+    "H007": {
+      "key": "a_91c1c1aea915a032ac531a9a",
+      "path": "assets/v3.4.12/heritage-1.js",
+      "outer": false
+    },
+    "H009": {
+      "key": "a_08a10ccf80c31470a788fa2a",
+      "path": "assets/v3.4.12/heritage-1.js",
+      "outer": false
+    },
+    "H012": {
+      "key": "a_fb2c4ffe34e65d08c5157020",
+      "path": "assets/v3.4.12/heritage-1.js",
+      "outer": false
+    },
+    "H013": {
+      "key": "a_7b28959993816a52371d4bf3",
+      "path": "assets/v3.4.12/heritage-1.js",
+      "outer": false
+    },
+    "H015": {
+      "key": "a_db8d1e4986a9eb43f14d436e",
+      "path": "assets/v3.4.12/heritage-1.js",
+      "outer": false
+    },
+    "H017": {
+      "key": "a_28a50190a6c5a0adc86a1b37",
+      "path": "assets/v3.4.12/heritage-2.js",
+      "outer": false
+    },
+    "H019": {
+      "key": "a_53c78fbf8348a41466378a25",
+      "path": "assets/v3.4.12/heritage-2.js",
+      "outer": false
+    },
+    "H021": {
+      "key": "a_50477b3da9b20e8327a24c90",
+      "path": "assets/v3.4.12/heritage-2.js",
+      "outer": false
+    },
+    "H023": {
+      "key": "a_fcc58d1b19f6c622c055425e",
+      "path": "assets/v3.4.12/heritage-2.js",
+      "outer": false
+    },
+    "H026": {
+      "key": "a_be845936bc74ac2beea36cc6",
+      "path": "assets/v3.4.12/heritage-2.js",
+      "outer": false
+    },
+    "H027": {
+      "key": "a_3b490b0fb28e9f40e532603e",
+      "path": "assets/v3.4.12/heritage-2.js",
+      "outer": false
+    },
+    "H029": {
+      "key": "a_743f6703a8ad1ccbba9ecf7a",
+      "path": "assets/v3.4.12/heritage-2.js",
+      "outer": false
+    },
+    "H031": {
+      "key": "a_5f7bed463f45d6255113ff20",
+      "path": "assets/v3.4.12/heritage-3.js",
+      "outer": false
+    },
+    "H033": {
+      "key": "a_47c48a90fc8aea6809a66044",
+      "path": "assets/v3.4.12/heritage-3.js",
+      "outer": false
+    },
+    "H035": {
+      "key": "a_979ba1bcf37011f4b9c873d2",
+      "path": "assets/v3.4.12/heritage-3.js",
+      "outer": false
+    },
+    "H037": {
+      "key": "a_ac62693e05648b02773086e8",
+      "path": "assets/v3.4.12/heritage-3.js",
+      "outer": false
+    },
+    "H039": {
+      "key": "a_21c30a63c63833bc513795d8",
+      "path": "assets/v3.4.12/heritage-3.js",
+      "outer": false
+    },
+    "H041": {
+      "key": "a_70b1b6c51e16800598c6659e",
+      "path": "assets/v3.4.12/heritage-3.js",
+      "outer": false
+    },
+    "H043": {
+      "key": "a_09ba8467657a82e50254b728",
+      "path": "assets/v3.4.12/heritage-4.js",
+      "outer": false
+    },
+    "H046": {
+      "key": "a_f2c670de51f31b5b5734b879",
+      "path": "assets/v3.4.12/heritage-4.js",
+      "outer": false
+    },
+    "H047": {
+      "key": "a_b130cea786eb9c687135a1af",
+      "path": "assets/v3.4.12/heritage-4.js",
+      "outer": false
+    },
+    "H049": {
+      "key": "a_3223fb61709202f1a65f5718",
+      "path": "assets/v3.4.12/heritage-4.js",
+      "outer": false
+    },
+    "H051": {
+      "key": "a_9c88a6841baff840dc4f890f",
+      "path": "assets/v3.4.12/heritage-4.js",
+      "outer": false
+    },
+    "H053": {
+      "key": "a_ad94ee5f35ceb6a597cf967e",
+      "path": "assets/v3.4.12/heritage-4.js",
+      "outer": false
+    },
+    "H055": {
+      "key": "a_a25452ad52940b4525a9a7f6",
+      "path": "assets/v3.4.12/heritage-4.js",
+      "outer": false
+    },
+    "H057": {
+      "key": "a_e306855b077a0effa97aeb89",
+      "path": "assets/v3.4.12/heritage-5.js",
+      "outer": false
+    },
+    "H059": {
+      "key": "a_74d9f8dbe6596ba4edb64f49",
+      "path": "assets/v3.4.12/heritage-5.js",
+      "outer": false
+    },
+    "H061": {
+      "key": "a_2cf435bb7414d476999c8371",
+      "path": "assets/v3.4.12/heritage-5.js",
+      "outer": false
+    },
+    "H063": {
+      "key": "a_ad2c01d701ad0706288200a2",
+      "path": "assets/v3.4.12/heritage-5.js",
+      "outer": false
+    },
+    "H065": {
+      "key": "a_5ca9ebb329455ad5d03e3775",
+      "path": "assets/v3.4.12/heritage-5.js",
+      "outer": false
+    },
+    "H067": {
+      "key": "a_08a1eaa7760774cad4d10653",
+      "path": "assets/v3.4.12/heritage-5.js",
+      "outer": false
+    },
+    "H069": {
+      "key": "a_5f084606422aa92925787109",
+      "path": "assets/v3.4.12/heritage-5.js",
+      "outer": false
+    },
+    "H071": {
+      "key": "a_de84d9e62b7fa48aa0db0c19",
+      "path": "assets/v3.4.12/heritage-6.js",
+      "outer": false
+    },
+    "H073": {
+      "key": "a_5ac80e5660dc1033f833b189",
+      "path": "assets/v3.4.12/heritage-6.js",
+      "outer": false
+    },
+    "H076": {
+      "key": "a_5d3b1de4bfc56f0d515f4e88",
+      "path": "assets/v3.4.12/heritage-6.js",
+      "outer": true
+    },
+    "H077": {
+      "key": "a_0b8963e27189505c2d522ed4",
+      "path": "assets/v3.4.12/heritage-6.js",
+      "outer": false
+    },
+    "H079": {
+      "key": "a_6d68c5178db3d1cb545092e6",
+      "path": "assets/v3.4.12/heritage-6.js",
+      "outer": false
+    },
+    "H081": {
+      "key": "a_1eac181a80978fd22627e27a",
+      "path": "assets/v3.4.12/heritage-6.js",
+      "outer": false
+    },
+    "H083": {
+      "key": "a_8e565c4ea781616e81c46ce0",
+      "path": "assets/v3.4.12/heritage-6.js",
+      "outer": false
+    },
+    "H085": {
+      "key": "a_3e1dde979fe40929919ba35c",
+      "path": "assets/v3.4.12/heritage-7.js",
+      "outer": false
+    },
+    "H087": {
+      "key": "a_77c250309c9cac6516a8d533",
+      "path": "assets/v3.4.12/heritage-7.js",
+      "outer": false
+    },
+    "H089": {
+      "key": "a_c89a73662561ab124810bf90",
+      "path": "assets/v3.4.12/heritage-7.js",
+      "outer": false
+    },
+    "H091": {
+      "key": "a_e8aa19ddcfa89e3244cc61aa",
+      "path": "assets/v3.4.12/heritage-7.js",
+      "outer": false
+    },
+    "H093": {
+      "key": "a_8d4f1bc7afdace620654ae8a",
+      "path": "assets/v3.4.12/heritage-7.js",
+      "outer": false
+    },
+    "H095": {
+      "key": "a_e09afaa2434f58d7f64023b4",
+      "path": "assets/v3.4.12/heritage-7.js",
+      "outer": false
+    },
+    "H097": {
+      "key": "a_ab5df140ce3d7dd5ffdb31e1",
+      "path": "assets/v3.4.12/heritage-7.js",
+      "outer": false
+    },
+    "H099": {
+      "key": "a_c7d0fca1eb1d7468b046661c",
+      "path": "assets/v3.4.12/heritage-8.js",
+      "outer": false
+    },
+    "H101": {
+      "key": "a_4f90b45f01b1df0271427367",
+      "path": "assets/v3.4.12/heritage-8.js",
+      "outer": false
+    },
+    "H103": {
+      "key": "a_0d205fd00771538c6e46b036",
+      "path": "assets/v3.4.12/heritage-8.js",
+      "outer": false
+    },
+    "H105": {
+      "key": "a_2f895c7099ef93fc4b44ce11",
+      "path": "assets/v3.4.12/heritage-8.js",
+      "outer": false
+    },
+    "H107": {
+      "key": "a_1910baf1227720ff0874784e",
+      "path": "assets/v3.4.12/heritage-8.js",
+      "outer": false
+    }
+  }
+}
