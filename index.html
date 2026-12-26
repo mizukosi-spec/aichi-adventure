@@ -14546,7 +14546,7 @@ drawModal=function(){if(custom()){v4Draw();return} $('dialog').classList.remove(
 updateHint=function(){
  if(railCanShow()){$('hint').textContent=railHint();$('hint').classList.remove('empty')}
  else if(data.scene==='world'&&!mobTrip()){
-  const a=fieldTargets(),key=touchLayout()?'決定':'Enter';
+  const a=fieldTargets(),key=questTouch()?'決定':'Enter';
   let txt=a.length>1?key+'：このマスを調べる（'+a.length+'件）':a.length?key+'：'+fieldName(a[0])+(a[0].kind==='station'?'から乗車':'を調べる'):tile(data.pos.x,data.pos.y)===0?'船で海を航海中':mobState().mode!=='walk'?MOB_BY_MODE.get(mobState().mode).name+'で移動中｜絵のマスで'+key:'絵のあるマスに乗って'+key+'で調べよう';
   step4Text($('hint'),txt);$('hint').classList.remove('empty')
  }else original.updateHint();railRender()
