@@ -33,6 +33,7 @@ jobs:
           cat qa/.qa419/part-*.txt | base64 --decode > work/ci-input.tar.gz
           echo '17bab261a0ee37e92a029744b37ab758feaff744458007808534ee7b13e47273  work/ci-input.tar.gz' | sha256sum -c -
           tar -xzf work/ci-input.tar.gz -C work
+          cp qa/.qa419/browser419.py work/integration419/browser419.py
           r=work/integration419
           mkdir -p "$r/source/school" "$r/source/home" "$r/testsite/shared" "$r/testsite/school" "$r/testsite/home"
           cp school-base/index.html school-base/pc.html school-base/school-update.json school-base/classroom.json "$r/source/school/"
