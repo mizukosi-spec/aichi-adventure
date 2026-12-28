@@ -1,0 +1,93 @@
+name: Aichi 4.0.19 isolated regression
+on:
+  push:
+    branches: [qa/aichi-v4.0.19-browser]
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: qa
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 9c78954b689f93eda06ab7d8e7717d4b13a51db9
+          path: school-base
+      - uses: actions/checkout@v4
+        with:
+          repository: mizukosi-spec/aichi-adventure-home
+          ref: bddd7c0c0b9a7204d245f17511309fb79847553d
+          path: home-base
+          persist-credentials: false
+      - name: Rebuild the verified release candidate without production writes
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir work
+          cat qa/.qa419/part-*.txt | base64 --decode > work/ci-input.tar.gz
+          echo '17bab261a0ee37e92a029744b37ab758feaff744458007808534ee7b13e47273  work/ci-input.tar.gz' | sha256sum -c -
+          tar -xzf work/ci-input.tar.gz -C work
+          r=work/integration419
+          mkdir -p "$r/source/school" "$r/source/home" "$r/testsite/shared" "$r/testsite/school" "$r/testsite/home"
+          cp school-base/index.html school-base/pc.html school-base/school-update.json school-base/classroom.json "$r/source/school/"
+          cp school-base/assets/v4/content.js "$r/source/school/content.js"
+          cp home-base/index.html home-base/pc.html "$r/source/home/"
+          cp home-base/.github/workflows/home-sync.yml "$r/source/home/home-sync.yml"
+          cp -a school-base/assets "$r/testsite/shared/"
+          ln -s ../shared/assets "$r/testsite/school/assets"
+          ln -s ../shared/assets "$r/testsite/home/assets"
+          cp home-base/pwa-* "$r/testsite/home/"
+          python "$r/build419.py"
+          python "$r/test_sync419.py"
+          python - <<'PY'
+          import pathlib,json,hashlib
+          r=pathlib.Path('work/integration419')
+          for f in json.loads((r/'release-candidate-manifest.json').read_text())['changedFiles']:
+              p=r/'candidate'/f['path']
+              assert p.stat().st_size==f['bytes'] and hashlib.sha256(p.read_bytes()).hexdigest()==f['sha256'], f['path']
+              print('Exact candidate:',f['path'],f['sha256'])
+          PY
+          for ed in school home; do cp "$r/candidate/$ed/"*.html "$r/testsite/$ed/"; done
+          cp "$r/candidate/school/school-update.json" "$r/source/school/classroom.json" "$r/testsite/school/"
+          python "$r/static419.py"
+          node "$r/unit419.js"
+          node "$r/dom419.js"
+          node "$r/save419.js"
+          node "$r/failsafe419.js"
+      - name: Install and run isolated Chromium regression
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -m pip install playwright
+          google-chrome --version
+          python work/integration419/browser419.py
+      - name: Stage exact passing school candidate on separate release branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import pathlib,json
+          rows=json.loads(pathlib.Path('work/integration419/browser-tests.json').read_text())
+          assert len(rows)==4 and all(r['result']=='PASS' for r in rows)
+          PY
+          test "$(git -C school-base rev-parse HEAD)" = 9c78954b689f93eda06ab7d8e7717d4b13a51db9
+          cp work/integration419/candidate/school/index.html work/integration419/candidate/school/pc.html work/integration419/candidate/school/school-update.json school-base/
+          git -C school-base config user.name 'github-actions[bot]'
+          git -C school-base config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git -C school-base add index.html pc.html school-update.json
+          git -C school-base commit -m "Aichi 4.0.19: audited questions and backwards-compatible sessions"
+          git -C school-base push origin HEAD:refs/heads/release/aichi-v4.0.19-tested
+          git -C school-base rev-parse HEAD
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: aichi419-regression
+          path: |
+            work/integration419/*-tests.json
+            work/integration419/comparison.json
