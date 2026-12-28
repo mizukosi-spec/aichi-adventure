@@ -155,8 +155,17 @@ with sync_playwright() as pw:
     c=page.evaluate('__qa419.current()')
     if c['question'].get('material'):
      m=page.locator('.aichi418-material');assert m.count()==1
-     assert m.locator('.aichi419-material-title').inner_text()==c['question']['material']['title']
-     assert m.locator('table, .aichi419-flow').count()>0
+     # The existing app converts higher-grade kanji only in the visible DOM.
+     # Compare exact converted labels AND every rendered data cell to the approved record.
+     material=c['question']['material']
+     convert=lambda x:page.evaluate('(s)=>AichiGrade4.convert(s,"QA419専用")',x)
+     assert m.locator('.aichi419-material-title').inner_text()==convert(material['title'])
+     if material['kind']=='flow':
+      assert m.locator('.aichi419-flow').all_inner_texts()==[convert('　'.join(row)) for row in material['rows']]
+     else:
+      assert m.locator('table').count()==1
+      displayed=m.locator('tr').evaluate_all("(rs)=>rs.map(r=>Array.from(r.cells,c=>c.innerText))")
+      assert displayed==[[convert(v) for v in row] for row in material['rows']],(material,displayed)
      # Verify device width and no horizontal screen overflow.
      dims=page.evaluate("({w:innerWidth,scroll:document.documentElement.scrollWidth,dialog:document.getElementById('dialog').getBoundingClientRect().width})")
      assert dims['scroll']<=dims['w']+1 and dims['dialog']<=dims['w']+1,dims
