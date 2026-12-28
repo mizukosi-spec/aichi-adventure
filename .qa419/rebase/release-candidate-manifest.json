@@ -1,0 +1,45 @@
+{
+  "auditedQuestions": 1883,
+  "legacyQuestions": 263,
+  "dedicatedQuestions": 1620,
+  "materials": 324,
+  "sourceSha256": "29640809e8a38bccaebc1fd808c6693a362e467a35927b95f92ec9f258e938c6",
+  "schoolHead": "910ddff00afb4c39bfea4111692d8a9d964ee4b7",
+  "homeHead": "dd0e8c9458a30fff41a48fc3879305b515eef6d5",
+  "schoolUpdateRevision": 76,
+  "productionWrites": false,
+  "candidateVersion": "4.0.19",
+  "baseVersion": "4.0.18.2",
+  "changedFiles": [
+    {
+      "path": "home/.github/workflows/home-sync.yml",
+      "bytes": 71727,
+      "sha256": "bfac10c0de395c48646ea33afc41e776852466875d17ea7c70ac79e96a4f68b2"
+    },
+    {
+      "path": "home/index.html",
+      "bytes": 12390714,
+      "sha256": "2265e3a9287607226eb4781c869d4910c0d7d8e98afee3f53ce14852ebaf7458"
+    },
+    {
+      "path": "home/pc.html",
+      "bytes": 12373116,
+      "sha256": "a5f2ec07e8b67be7fa81a6e768e3878cd7c1c5316a06fd0b673eed16c7e8a549"
+    },
+    {
+      "path": "school/index.html",
+      "bytes": 12408695,
+      "sha256": "8fe3264e4735a10868f383b15b050633d276d72e253fa09d768fcd3e8f70db9d"
+    },
+    {
+      "path": "school/pc.html",
+      "bytes": 12391101,
+      "sha256": "9ee8a5c57d8fc0069a7ea06baea8638869d3931b9147a9fcfeec0e48862a84b8"
+    },
+    {
+      "path": "school/school-update.json",
+      "bytes": 81,
+      "sha256": "05df2bda3311ac1932297b6aa8592410b54c48ea49b037ed36b216eea9cd15a1"
+    }
+  ]
+}
